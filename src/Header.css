@@ -1,0 +1,39 @@
+/* Keeps the menu in reach on long pages */
+.header {
+  position: sticky;
+  top: 0;
+  /* Keeps the rotated FAQ arrows from drawing over the header */
+  z-index: 1;
+
+  background-color: var(--bar-bg-color);
+  color: var(--bar-text-color);
+}
+
+.header__inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0 1rem;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 0.75rem var(--gutter);
+}
+
+.header__title {
+  font-size: 1.25rem;
+}
+
+/* Full-width row for the open menu on phones */
+.header__nav {
+  grid-column: span 2;
+}
+
+@media (min-width: 48rem) {
+  .header__title {
+    font-size: 1.5rem;
+  }
+
+  .header__nav {
+    grid-column: span 1;
+  }
+}

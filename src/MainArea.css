@@ -1,0 +1,19 @@
+.main {
+  width: 100%;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 2.5rem var(--gutter) 3rem;
+}
+
+/* Room for the sticky header (about 15.3rem with the menu open) when keyboard focus scrolls the page.
+   Set on the content, not on html, so focusing the menu doesn't make the page jump */
+.main * {
+  scroll-margin-top: 16.5rem;
+}
+
+/* The header is only about 4rem tall here */
+@media (min-width: 48rem) {
+  .main * {
+    scroll-margin-top: 5rem;
+  }
+}

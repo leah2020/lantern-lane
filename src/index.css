@@ -1,0 +1,133 @@
+:root {
+  --paper: #fbf7ef;
+  --white: #fffdf8;
+  --sand: #f3ecdf;
+  --line: #e6dccb;
+  --ink: #1f2430;
+  --slate: #4d5563;
+  --night: #1d2b4a;
+  --mist: #d8deea;
+  --lantern: #f3b53f;
+  --lantern-light: #f7cd78;
+  --lantern-dark: #906209;
+  --ember: #a8231b;
+  --night-light: #2b3d63;
+
+  --page-bg-color: var(--paper);
+  --text-color: var(--ink);
+  --muted-text-color: var(--slate);
+  --link-color: var(--night);
+  /* Darker gold so it passes 4.5:1 on the light menu */
+  --current-link-color: var(--lantern-dark);
+  --bar-bg-color: var(--night);
+  --bar-text-color: var(--paper);
+  --bar-hover-bg-color: var(--night-light);
+  --accent-color: var(--lantern);
+  --accent-hover-color: var(--lantern-light);
+  --card-bg-color: var(--white);
+  --card-line-color: var(--line);
+  --stripe-bg-color: var(--sand);
+  --button-color: var(--night);
+  --button-hover-bg-color: var(--mist);
+  --strong-button-hover-bg-color: var(--slate);
+  --backdrop-color: rgb(29 43 74 / 0.6);
+  --required-color: var(--lantern-dark);
+  --error-color: var(--ember);
+
+  --gutter: 1rem;
+  /* Includes the side padding, so the text column is 46rem */
+  --content-width: 50rem;
+  --heading-font: Georgia, "Times New Roman", serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+/* The margin reset above removes the dialog's centering */
+dialog {
+  margin: auto;
+}
+
+body {
+  background-color: var(--page-bg-color);
+  color: var(--text-color);
+
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading-font);
+  line-height: 1.2;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: var(--link-color);
+}
+
+label {
+  display: block;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1.25rem;
+  border: 0.125rem solid var(--button-color);
+  border-radius: 999px;
+
+  background-color: transparent;
+  color: var(--button-color);
+
+  font-weight: 700;
+}
+
+button:hover {
+  background-color: var(--button-hover-bg-color);
+}
+
+.cta {
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  border: 0;
+  border-radius: 999px;
+
+  background-color: var(--accent-color);
+  color: var(--button-color);
+
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.cta:hover {
+  background-color: var(--accent-hover-color);
+}
+
+:focus-visible {
+  outline: 0.1875rem solid var(--button-color);
+  outline-offset: 0.125rem;
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --gutter: 2rem;
+  }
+}

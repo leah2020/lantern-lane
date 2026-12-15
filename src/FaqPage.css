@@ -1,0 +1,77 @@
+.faq-page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.faq-page__title {
+  font-size: 2rem;
+  text-align: center;
+}
+
+.faq-page__intro {
+  max-width: 36rem;
+  margin: 0 auto;
+
+  font-size: 1.125rem;
+  text-align: center;
+}
+
+.faq-page__filters {
+  display: grid;
+  gap: 1rem;
+  padding: 1.25rem;
+  border: 0.0625rem solid var(--card-line-color);
+  border-radius: 1rem;
+
+  background-color: var(--card-bg-color);
+}
+
+.faq-page__label {
+  font-weight: 600;
+}
+
+.faq-page__input {
+  width: 100%;
+  margin-top: 0.25rem;
+  padding: 0.5rem 0.75rem;
+  border: 0.125rem solid var(--muted-text-color);
+  border-radius: 0.5rem;
+
+  background-color: var(--page-bg-color);
+  color: var(--text-color);
+}
+
+.faq-page__count {
+  color: var(--muted-text-color);
+
+  font-weight: 600;
+}
+
+.faq-page__list {
+  padding: 0;
+  border-top: 0.0625rem solid var(--card-line-color);
+
+  list-style: none;
+}
+
+.faq-page__item {
+  border-bottom: 0.0625rem solid var(--card-line-color);
+}
+
+.faq-page__item:nth-child(even) {
+  background-color: var(--stripe-bg-color);
+}
+
+.faq-page__empty {
+  padding: 1.25rem;
+  border: 0.0625rem solid var(--card-line-color);
+  border-radius: 1rem;
+
+  background-color: var(--card-bg-color);
+}
+
+@media (min-width: 48rem) {
+  .faq-page__filters {
+    grid-template-columns: 1fr 14rem;
+  }
+}

@@ -1,0 +1,57 @@
+.cats-page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.cats-page__title {
+  font-size: 2rem;
+  text-align: center;
+}
+
+.cats-page__intro {
+  max-width: 36rem;
+  margin: 0 auto;
+
+  font-size: 1.125rem;
+  text-align: center;
+}
+
+/* No wider than the photos */
+.cats-page__list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 22rem;
+  margin: 0 auto;
+  padding: 0;
+
+  list-style: none;
+}
+
+.cats-page__visit {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding-top: 2rem;
+  border-top: 0.0625rem solid var(--card-line-color);
+}
+
+.cats-page__visit-title {
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.cats-page__visit-text {
+  max-width: 36rem;
+
+  text-align: center;
+}
+
+@media (min-width: 48rem) {
+  .cats-page__list {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 45.5rem;
+  }
+}

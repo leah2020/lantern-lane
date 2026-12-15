@@ -1,0 +1,35 @@
+.cat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-bottom: 1.25rem;
+  border: 0.0625rem solid var(--card-line-color);
+  border-radius: 1rem;
+  overflow: hidden;
+
+  background-color: var(--card-bg-color);
+}
+
+.cat-card__photo {
+  width: 100%;
+
+  aspect-ratio: 8 / 5;
+}
+
+.cat-card__name,
+.cat-card__facts,
+.cat-card__about {
+  margin: 0 1.25rem;
+}
+
+.cat-card__name {
+  margin-top: 0.5rem;
+
+  font-size: 1.5rem;
+}
+
+.cat-card__facts {
+  color: var(--muted-text-color);
+
+  font-weight: 600;
+}

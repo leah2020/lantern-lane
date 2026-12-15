@@ -1,0 +1,45 @@
+.accordion-section__heading {
+  font-size: 1.125rem;
+}
+
+.accordion-section__toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: 0;
+
+  text-align: left;
+}
+
+.accordion-section__toggle::after {
+  content: "";
+  flex: none;
+  width: 0.625rem;
+  height: 0.625rem;
+  margin-top: -0.25rem;
+  border-right: 0.125rem solid;
+  border-bottom: 0.125rem solid;
+
+  transform: rotate(45deg);
+}
+
+.accordion-section__toggle[aria-expanded="true"]::after {
+  margin: 0 0 -0.25rem;
+
+  transform: rotate(-135deg);
+}
+
+.accordion-section__panel {
+  padding: 0 1rem 1rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .accordion-section__toggle::after {
+    transition: transform 0.2s ease;
+  }
+}
